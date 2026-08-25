@@ -1,4 +1,3 @@
-# This code is created by Chanwoo Yoon ad Juwon Lee
 import os
 
 # Only the TensorFlow backend supports string inputs.
