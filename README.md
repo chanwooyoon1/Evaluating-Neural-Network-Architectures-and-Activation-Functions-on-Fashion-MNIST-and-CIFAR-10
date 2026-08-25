@@ -1,0 +1,1 @@
+# Evaluating-Neural-Network-Architectures-and-Activation-Functions-on-Fashion-MNIST-and-CIFAR-10
